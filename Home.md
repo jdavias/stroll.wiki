@@ -1,0 +1,1 @@
+[https://dev.to/lenoir_aaron/what-is-bitcoin-mining-3n8](https://dev.to/lenoir_aaron/what-is-bitcoin-mining-3n8)
